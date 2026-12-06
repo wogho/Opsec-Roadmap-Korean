@@ -1,37 +1,1008 @@
 {
-  "nodes": [
-    {"id":"b7e1912a4f510001","type":"file","file":"00_백서-안내/03_기준-위협-모델.md","x":0,"y":0,"width":400,"height":240,"color":"1"},
-    {"id":"b7e1912a4f510002","type":"file","file":"01_OPSEC-기초/03_위험평가와-통제선정.md","x":520,"y":0,"width":400,"height":240,"color":"1"},
-    {"id":"b7e1912a4f510003","type":"file","file":"02_신원과-접근/00_영역-개요.md","x":1040,"y":-360,"width":400,"height":240,"color":"4"},
-    {"id":"b7e1912a4f510004","type":"file","file":"03_기기와-플랫폼/00_영역-개요.md","x":1040,"y":-60,"width":400,"height":240,"color":"4"},
-    {"id":"b7e1912a4f510005","type":"file","file":"04_네트워크와-메타데이터/00_영역-개요.md","x":1040,"y":240,"width":400,"height":240,"color":"4"},
-    {"id":"b7e1912a4f510006","type":"file","file":"05_데이터와-암호화/00_영역-개요.md","x":1560,"y":-250,"width":400,"height":240,"color":"4"},
-    {"id":"b7e1912a4f510007","type":"file","file":"06_통신과-협업/00_영역-개요.md","x":1560,"y":150,"width":400,"height":240,"color":"4"},
-    {"id":"b7e1912a4f510008","type":"file","file":"07_운영과-대응/00_영역-개요.md","x":2080,"y":0,"width":400,"height":240,"color":"5"},
-    {"id":"b7e1912a4f510009","type":"file","file":"08_적용-프로파일/00_영역-개요.md","x":520,"y":-400,"width":400,"height":240,"color":"6"},
-    {"id":"b7e1912a4f51000a","type":"file","file":"09_부록/02_통제-카탈로그.md","x":1560,"y":-600,"width":400,"height":240,"color":"5"},
-    {"id":"b7e1912a4f51000b","type":"file","file":"09_부록/05_참고문헌.md","x":2600,"y":-180,"width":400,"height":240,"color":"5"},
-    {"id":"b7e1912a4f51000c","type":"file","file":"09_부록/07_품질-검증.md","x":2600,"y":180,"width":400,"height":240,"color":"5"},
-    {"id":"b7e1912a4f51000d","type":"file","file":"09_부록/08_OPSEC-지식그래프-허브.md","x":0,"y":-400,"width":400,"height":240,"color":"3"}
-  ],
-  "edges": [
-    {"id":"e7e1912a4f510001","fromNode":"b7e1912a4f510001","fromSide":"right","toNode":"b7e1912a4f510002","toSide":"left","label":"drives"},
-    {"id":"e7e1912a4f510002","fromNode":"b7e1912a4f510002","fromSide":"right","toNode":"b7e1912a4f510003","toSide":"left","label":"selects"},
-    {"id":"e7e1912a4f510003","fromNode":"b7e1912a4f510002","fromSide":"right","toNode":"b7e1912a4f510004","toSide":"left","label":"selects"},
-    {"id":"e7e1912a4f510004","fromNode":"b7e1912a4f510002","fromSide":"right","toNode":"b7e1912a4f510005","toSide":"left","label":"selects"},
-    {"id":"e7e1912a4f510005","fromNode":"b7e1912a4f510003","fromSide":"right","toNode":"b7e1912a4f510006","toSide":"left","label":"depends_on"},
-    {"id":"e7e1912a4f510006","fromNode":"b7e1912a4f510004","fromSide":"right","toNode":"b7e1912a4f510006","toSide":"left","label":"depends_on"},
-    {"id":"e7e1912a4f510007","fromNode":"b7e1912a4f510005","fromSide":"right","toNode":"b7e1912a4f510007","toSide":"left","label":"depends_on"},
-    {"id":"e7e1912a4f510008","fromNode":"b7e1912a4f510006","fromSide":"right","toNode":"b7e1912a4f510008","toSide":"left","label":"operationalized_by"},
-    {"id":"e7e1912a4f510009","fromNode":"b7e1912a4f510007","fromSide":"right","toNode":"b7e1912a4f510008","toSide":"left","label":"operationalized_by"},
-    {"id":"e7e1912a4f51000a","fromNode":"b7e1912a4f510004","fromSide":"right","toNode":"b7e1912a4f510008","toSide":"left","label":"operationalized_by"},
-    {"id":"e7e1912a4f51000b","fromNode":"b7e1912a4f510009","fromSide":"bottom","toNode":"b7e1912a4f510002","toSide":"top","label":"tailored_by"},
-    {"id":"e7e1912a4f51000c","fromNode":"b7e1912a4f51000a","fromSide":"bottom","toNode":"b7e1912a4f510003","toSide":"top","label":"maps"},
-    {"id":"e7e1912a4f51000d","fromNode":"b7e1912a4f51000a","fromSide":"bottom","toNode":"b7e1912a4f510004","toSide":"top","label":"maps"},
-    {"id":"e7e1912a4f51000e","fromNode":"b7e1912a4f51000a","fromSide":"bottom","toNode":"b7e1912a4f510005","toSide":"top","label":"maps"},
-    {"id":"e7e1912a4f51000f","fromNode":"b7e1912a4f510008","fromSide":"right","toNode":"b7e1912a4f51000b","toSide":"left","label":"verified_by"},
-    {"id":"e7e1912a4f510010","fromNode":"b7e1912a4f510008","fromSide":"right","toNode":"b7e1912a4f51000c","toSide":"left","label":"verified_by"},
-    {"id":"e7e1912a4f510011","fromNode":"b7e1912a4f51000c","fromSide":"bottom","toNode":"b7e1912a4f510001","toSide":"bottom","label":"updates"},
-    {"id":"e7e1912a4f510012","fromNode":"b7e1912a4f51000d","fromSide":"right","toNode":"b7e1912a4f510001","toSide":"top","label":"central"}
-  ]
+ "nodes": [
+  {
+   "id": "b7e1912a4f510001",
+   "type": "file",
+   "file": "00_백서-안내/03_기준-위협-모델.md",
+   "x": 0,
+   "y": 0,
+   "width": 400,
+   "height": 240,
+   "color": "1"
+  },
+  {
+   "id": "b7e1912a4f510002",
+   "type": "file",
+   "file": "01_OPSEC-기초/03_위험평가와-통제선정.md",
+   "x": 520,
+   "y": 0,
+   "width": 400,
+   "height": 240,
+   "color": "1"
+  },
+  {
+   "id": "b7e1912a4f510003",
+   "type": "file",
+   "file": "02_신원과-접근/00_영역-개요.md",
+   "x": 1040,
+   "y": -360,
+   "width": 400,
+   "height": 240,
+   "color": "4"
+  },
+  {
+   "id": "b7e1912a4f510004",
+   "type": "file",
+   "file": "03_기기와-플랫폼/00_영역-개요.md",
+   "x": 1040,
+   "y": -60,
+   "width": 400,
+   "height": 240,
+   "color": "4"
+  },
+  {
+   "id": "b7e1912a4f510005",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/00_영역-개요.md",
+   "x": 1040,
+   "y": 240,
+   "width": 400,
+   "height": 240,
+   "color": "4"
+  },
+  {
+   "id": "b7e1912a4f510006",
+   "type": "file",
+   "file": "05_데이터와-암호화/00_영역-개요.md",
+   "x": 1560,
+   "y": -250,
+   "width": 400,
+   "height": 240,
+   "color": "4"
+  },
+  {
+   "id": "b7e1912a4f510007",
+   "type": "file",
+   "file": "06_통신과-협업/00_영역-개요.md",
+   "x": 1560,
+   "y": 150,
+   "width": 400,
+   "height": 240,
+   "color": "4"
+  },
+  {
+   "id": "b7e1912a4f510008",
+   "type": "file",
+   "file": "07_운영과-대응/00_영역-개요.md",
+   "x": 2080,
+   "y": 0,
+   "width": 400,
+   "height": 240,
+   "color": "5"
+  },
+  {
+   "id": "b7e1912a4f510009",
+   "type": "file",
+   "file": "08_적용-프로파일/00_영역-개요.md",
+   "x": 520,
+   "y": -400,
+   "width": 400,
+   "height": 240,
+   "color": "6"
+  },
+  {
+   "id": "b7e1912a4f51000a",
+   "type": "file",
+   "file": "09_부록/02_통제-카탈로그.md",
+   "x": 1560,
+   "y": -600,
+   "width": 400,
+   "height": 240,
+   "color": "5"
+  },
+  {
+   "id": "b7e1912a4f51000b",
+   "type": "file",
+   "file": "09_부록/05_참고문헌.md",
+   "x": 2600,
+   "y": -180,
+   "width": 400,
+   "height": 240,
+   "color": "5"
+  },
+  {
+   "id": "b7e1912a4f51000c",
+   "type": "file",
+   "file": "09_부록/07_품질-검증.md",
+   "x": 2600,
+   "y": 180,
+   "width": 400,
+   "height": 240,
+   "color": "5"
+  },
+  {
+   "id": "b7e1912a4f51000d",
+   "type": "file",
+   "file": "09_부록/08_OPSEC-지식그래프-허브.md",
+   "x": 0,
+   "y": -400,
+   "width": 400,
+   "height": 240,
+   "color": "3"
+  },
+  {
+   "id": "a7e20000000001",
+   "type": "group",
+   "x": -40,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "00 가이드 안내",
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000002",
+   "type": "file",
+   "file": "00_백서-안내/00_백서-홈.md",
+   "x": -20,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000003",
+   "type": "file",
+   "file": "00_백서-안내/01_목적과-범위.md",
+   "x": -20,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000004",
+   "type": "file",
+   "file": "00_백서-안내/02_문서-규범과-등급.md",
+   "x": -20,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000005",
+   "type": "file",
+   "file": "00_백서-안내/04_문서-거버넌스.md",
+   "x": -20,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "a7e20000000006",
+   "type": "group",
+   "x": 400,
+   "y": 900,
+   "width": 400,
+   "height": 1180,
+   "label": "01 OPSEC 기초",
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000007",
+   "type": "file",
+   "file": "01_OPSEC-기초/00_영역-개요.md",
+   "x": 420,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000008",
+   "type": "file",
+   "file": "01_OPSEC-기초/01_OPSEC-수명주기.md",
+   "x": 420,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e20000000009",
+   "type": "file",
+   "file": "01_OPSEC-기초/02_위협-모델링.md",
+   "x": 420,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e2000000000a",
+   "type": "file",
+   "file": "01_OPSEC-기초/04_인간요인과-실패관리.md",
+   "x": 420,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "b7e2000000000b",
+   "type": "file",
+   "file": "01_OPSEC-기초/05_핵심-행동수칙.md",
+   "x": 420,
+   "y": 1840,
+   "width": 360,
+   "height": 180,
+   "color": "1"
+  },
+  {
+   "id": "a7e2000000000c",
+   "type": "group",
+   "x": 840,
+   "y": 900,
+   "width": 400,
+   "height": 1180,
+   "label": "02 신원과 접근",
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000000d",
+   "type": "file",
+   "file": "02_신원과-접근/01_신원-분리와-계정-수명주기.md",
+   "x": 860,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000000e",
+   "type": "file",
+   "file": "02_신원과-접근/02_인증과-계정-복구.md",
+   "x": 860,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000000f",
+   "type": "file",
+   "file": "02_신원과-접근/03_전화번호와-본인인증.md",
+   "x": 860,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000010",
+   "type": "file",
+   "file": "02_신원과-접근/04_이메일과-별칭.md",
+   "x": 860,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000011",
+   "type": "file",
+   "file": "02_신원과-접근/05_결제-주소-실물-신원.md",
+   "x": 860,
+   "y": 1840,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "a7e20000000012",
+   "type": "group",
+   "x": 1280,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "03 기기와 플랫폼",
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000013",
+   "type": "file",
+   "file": "03_기기와-플랫폼/01_플랫폼-선정과-격리.md",
+   "x": 1300,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000014",
+   "type": "file",
+   "file": "03_기기와-플랫폼/02_패치와-소프트웨어-공급망.md",
+   "x": 1300,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000015",
+   "type": "file",
+   "file": "03_기기와-플랫폼/03_모바일과-물리보안.md",
+   "x": 1300,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000016",
+   "type": "file",
+   "file": "03_기기와-플랫폼/04_가정-내-기기와-스토커웨어.md",
+   "x": 1300,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "a7e20000000017",
+   "type": "group",
+   "x": 1720,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "04 네트워크와 메타데이터",
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000018",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/01_관찰면과-식별자.md",
+   "x": 1740,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000019",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/02_VPN-Tor-프록시.md",
+   "x": 1740,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000001a",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/03_DNS-브라우저-무선.md",
+   "x": 1740,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000001b",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/04_위치정보와-이동-흔적.md",
+   "x": 1740,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "a7e2000000001c",
+   "type": "group",
+   "x": 2160,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "05 데이터와 암호화",
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000001d",
+   "type": "file",
+   "file": "05_데이터와-암호화/01_데이터-분류와-최소화.md",
+   "x": 2180,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000001e",
+   "type": "file",
+   "file": "05_데이터와-암호화/02_저장-암호화와-키관리.md",
+   "x": 2180,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e2000000001f",
+   "type": "file",
+   "file": "05_데이터와-암호화/03_백업-삭제-복구.md",
+   "x": 2180,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000020",
+   "type": "file",
+   "file": "05_데이터와-암호화/04_파일-수신-검증-공유.md",
+   "x": 2180,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "a7e20000000021",
+   "type": "group",
+   "x": 2600,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "06 통신과 협업",
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000022",
+   "type": "file",
+   "file": "06_통신과-협업/01_메시징-이메일-회의.md",
+   "x": 2620,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000023",
+   "type": "file",
+   "file": "06_통신과-협업/02_상대방과-게시-위험.md",
+   "x": 2620,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000024",
+   "type": "file",
+   "file": "06_통신과-협업/03_SNS와-디지털-발자국-정리.md",
+   "x": 2620,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e20000000025",
+   "type": "file",
+   "file": "06_통신과-협업/04_대인관계와-사회공학-방어.md",
+   "x": 2620,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "a7e20000000026",
+   "type": "group",
+   "x": 3040,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "07 운영과 대응",
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000027",
+   "type": "file",
+   "file": "07_운영과-대응/01_변경관리와-모니터링.md",
+   "x": 3060,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000028",
+   "type": "file",
+   "file": "07_운영과-대응/02_사고대응과-복구.md",
+   "x": 3060,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000029",
+   "type": "file",
+   "file": "07_운영과-대응/03_검증-훈련-지표.md",
+   "x": 3060,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e2000000002a",
+   "type": "file",
+   "file": "07_운영과-대응/04_법적-절차-대응.md",
+   "x": 3060,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "a7e2000000002b",
+   "type": "group",
+   "x": 3480,
+   "y": 900,
+   "width": 400,
+   "height": 960,
+   "label": "08 적용 프로파일",
+   "color": "6"
+  },
+  {
+   "id": "b7e2000000002c",
+   "type": "file",
+   "file": "08_적용-프로파일/01_P1-일반-개인.md",
+   "x": 3500,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "b7e2000000002d",
+   "type": "file",
+   "file": "08_적용-프로파일/02_P2-가족-지인-분리.md",
+   "x": 3500,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "b7e2000000002e",
+   "type": "file",
+   "file": "08_적용-프로파일/03_P3-고위험-익명활동.md",
+   "x": 3500,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "b7e2000000002f",
+   "type": "file",
+   "file": "08_적용-프로파일/04_P4-여행과-국경.md",
+   "x": 3500,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "6"
+  },
+  {
+   "id": "a7e20000000030",
+   "type": "group",
+   "x": 3920,
+   "y": 900,
+   "width": 400,
+   "height": 1620,
+   "label": "09 부록",
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000031",
+   "type": "file",
+   "file": "09_부록/00_영역-개요.md",
+   "x": 3940,
+   "y": 960,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000032",
+   "type": "file",
+   "file": "09_부록/01_용어집.md",
+   "x": 3940,
+   "y": 1180,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000033",
+   "type": "file",
+   "file": "09_부록/03_위협-모델-워크시트.md",
+   "x": 3940,
+   "y": 1400,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000034",
+   "type": "file",
+   "file": "09_부록/04_점검표.md",
+   "x": 3940,
+   "y": 1620,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000035",
+   "type": "file",
+   "file": "09_부록/06_기술-제품-평가-대장.md",
+   "x": 3940,
+   "y": 1840,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000036",
+   "type": "file",
+   "file": "09_부록/09_원본-대조표.md",
+   "x": 3940,
+   "y": 2060,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "b7e20000000037",
+   "type": "file",
+   "file": "09_부록/10_추가-강화-항목.md",
+   "x": 3940,
+   "y": 2280,
+   "width": 360,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "c7e20000000038",
+   "type": "text",
+   "x": -560,
+   "y": 0,
+   "width": 460,
+   "height": 330,
+   "color": "1",
+   "text": "## 제3자 T1~T6\n- T1 가족·동거인·연인\n- T2 지인·직장·커뮤니티\n- T3 플랫폼·광고·데이터 브로커\n- T4 범죄자·스토커·표적 공격자\n- T5 통신사·서비스 운영자\n- T6 정부·수사기관\n\n진입점: [[09_부록/08_OPSEC-지식그래프-허브|허브의 제3자별 진입점]]"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e7e1912a4f510001",
+   "fromNode": "b7e1912a4f510001",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510002",
+   "toSide": "left",
+   "label": "drives"
+  },
+  {
+   "id": "e7e1912a4f510002",
+   "fromNode": "b7e1912a4f510002",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510003",
+   "toSide": "left",
+   "label": "selects"
+  },
+  {
+   "id": "e7e1912a4f510003",
+   "fromNode": "b7e1912a4f510002",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510004",
+   "toSide": "left",
+   "label": "selects"
+  },
+  {
+   "id": "e7e1912a4f510004",
+   "fromNode": "b7e1912a4f510002",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510005",
+   "toSide": "left",
+   "label": "selects"
+  },
+  {
+   "id": "e7e1912a4f510005",
+   "fromNode": "b7e1912a4f510003",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510006",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e7e1912a4f510006",
+   "fromNode": "b7e1912a4f510004",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510006",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e7e1912a4f510007",
+   "fromNode": "b7e1912a4f510005",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510007",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e7e1912a4f510008",
+   "fromNode": "b7e1912a4f510006",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510008",
+   "toSide": "left",
+   "label": "operationalized_by"
+  },
+  {
+   "id": "e7e1912a4f510009",
+   "fromNode": "b7e1912a4f510007",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510008",
+   "toSide": "left",
+   "label": "operationalized_by"
+  },
+  {
+   "id": "e7e1912a4f51000a",
+   "fromNode": "b7e1912a4f510004",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510008",
+   "toSide": "left",
+   "label": "operationalized_by"
+  },
+  {
+   "id": "e7e1912a4f51000b",
+   "fromNode": "b7e1912a4f510009",
+   "fromSide": "bottom",
+   "toNode": "b7e1912a4f510002",
+   "toSide": "top",
+   "label": "tailored_by"
+  },
+  {
+   "id": "e7e1912a4f51000c",
+   "fromNode": "b7e1912a4f51000a",
+   "fromSide": "bottom",
+   "toNode": "b7e1912a4f510003",
+   "toSide": "top",
+   "label": "maps"
+  },
+  {
+   "id": "e7e1912a4f51000d",
+   "fromNode": "b7e1912a4f51000a",
+   "fromSide": "bottom",
+   "toNode": "b7e1912a4f510004",
+   "toSide": "top",
+   "label": "maps"
+  },
+  {
+   "id": "e7e1912a4f51000e",
+   "fromNode": "b7e1912a4f51000a",
+   "fromSide": "bottom",
+   "toNode": "b7e1912a4f510005",
+   "toSide": "top",
+   "label": "maps"
+  },
+  {
+   "id": "e7e1912a4f51000f",
+   "fromNode": "b7e1912a4f510008",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f51000b",
+   "toSide": "left",
+   "label": "verified_by"
+  },
+  {
+   "id": "e7e1912a4f510010",
+   "fromNode": "b7e1912a4f510008",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f51000c",
+   "toSide": "left",
+   "label": "verified_by"
+  },
+  {
+   "id": "e7e1912a4f510011",
+   "fromNode": "b7e1912a4f51000c",
+   "fromSide": "bottom",
+   "toNode": "b7e1912a4f510001",
+   "toSide": "bottom",
+   "label": "updates"
+  },
+  {
+   "id": "e7e1912a4f510012",
+   "fromNode": "b7e1912a4f51000d",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510001",
+   "toSide": "top",
+   "label": "central"
+  },
+  {
+   "id": "e2a0000000000001",
+   "fromNode": "b7e1912a4f510001",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000001",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000002",
+   "fromNode": "b7e1912a4f510002",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000006",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000003",
+   "fromNode": "b7e1912a4f510003",
+   "fromSide": "bottom",
+   "toNode": "a7e2000000000c",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000004",
+   "fromNode": "b7e1912a4f510004",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000012",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000005",
+   "fromNode": "b7e1912a4f510005",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000017",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000006",
+   "fromNode": "b7e1912a4f510006",
+   "fromSide": "bottom",
+   "toNode": "a7e2000000001c",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000007",
+   "fromNode": "b7e1912a4f510007",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000021",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000008",
+   "fromNode": "b7e1912a4f510008",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000026",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a0000000000009",
+   "fromNode": "b7e1912a4f510009",
+   "fromSide": "bottom",
+   "toNode": "a7e2000000002b",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a000000000000a",
+   "fromNode": "b7e1912a4f51000d",
+   "fromSide": "bottom",
+   "toNode": "a7e20000000030",
+   "toSide": "top",
+   "label": "contains"
+  },
+  {
+   "id": "e2a000000000000b",
+   "fromNode": "b7e1912a4f510001",
+   "fromSide": "left",
+   "toNode": "c7e20000000038",
+   "toSide": "right",
+   "label": "defines"
+  },
+  {
+   "id": "e2a000000000000c",
+   "fromNode": "b7e20000000009",
+   "fromSide": "right",
+   "toNode": "b7e20000000033",
+   "toSide": "left",
+   "label": "uses"
+  },
+  {
+   "id": "e2a000000000000d",
+   "fromNode": "b7e20000000036",
+   "fromSide": "right",
+   "toNode": "b7e2000000000b",
+   "toSide": "left",
+   "label": "maps"
+  },
+  {
+   "id": "e2a000000000000e",
+   "fromNode": "b7e20000000025",
+   "fromSide": "right",
+   "toNode": "b7e2000000000a",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a000000000000f",
+   "fromNode": "b7e20000000016",
+   "fromSide": "right",
+   "toNode": "b7e2000000002d",
+   "toSide": "left",
+   "label": "tailored_by"
+  },
+  {
+   "id": "e2a0000000000010",
+   "fromNode": "b7e2000000002a",
+   "fromSide": "right",
+   "toNode": "b7e2000000002e",
+   "toSide": "left",
+   "label": "tailored_by"
+  },
+  {
+   "id": "e2a0000000000011",
+   "fromNode": "b7e2000000000f",
+   "fromSide": "right",
+   "toNode": "b7e2000000002c",
+   "toSide": "left",
+   "label": "tailored_by"
+  },
+  {
+   "id": "e2a0000000000012",
+   "fromNode": "b7e2000000001e",
+   "fromSide": "right",
+   "toNode": "b7e2000000002a",
+   "toSide": "left",
+   "label": "counters T6"
+  },
+  {
+   "id": "e2a0000000000013",
+   "fromNode": "b7e2000000001b",
+   "fromSide": "right",
+   "toNode": "b7e20000000016",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a0000000000014",
+   "fromNode": "b7e20000000034",
+   "fromSide": "right",
+   "toNode": "b7e1912a4f510001",
+   "toSide": "left",
+   "label": "updates"
+  },
+  {
+   "id": "e2a0000000000015",
+   "fromNode": "b7e2000000000b",
+   "fromSide": "right",
+   "toNode": "b7e20000000034",
+   "toSide": "left",
+   "label": "verified_by"
+  }
+ ]
 }
