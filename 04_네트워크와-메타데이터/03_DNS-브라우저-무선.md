@@ -2,7 +2,7 @@
 title: DNS·브라우저·무선
 document_id: NET-03
 version: 3.0
-status: 초안
+status: 기준선
 last_reviewed: 2026-12-07
 review_cycle: 3개월
 tags: [opsec, dns, doh, browser, fingerprinting, wifi, bluetooth, wps]

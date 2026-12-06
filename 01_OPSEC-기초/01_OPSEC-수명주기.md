@@ -2,7 +2,7 @@
 title: OPSEC 수명주기
 document_id: FND-01
 version: 3.0
-status: 초안
+status: 기준선
 last_reviewed: 2026-12-07
 review_cycle: 6개월
 tags: [opsec, lifecycle, critical-information, indicators, purple-dragon, nsdd-298]

@@ -4,7 +4,7 @@ aliases: [OPSEC Knowledge Graph, 관계성 지도 허브]
 document_id: APP-08
 type: index
 version: 3.0
-status: 초안
+status: 기준선
 last_reviewed: 2026-12-07
 review_cycle: 3개월
 kg_graph_size: 68
