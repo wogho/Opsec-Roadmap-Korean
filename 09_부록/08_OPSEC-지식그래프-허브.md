@@ -3,9 +3,9 @@ title: OPSEC 지식그래프 허브
 aliases: [OPSEC Knowledge Graph, 관계성 지도 허브]
 document_id: APP-08
 type: index
-version: 2.0
-status: 기준선
-last_reviewed: 2026-12-06
+version: 3.0
+status: 초안
+last_reviewed: 2026-12-07
 review_cycle: 3개월
 kg_graph_size: 68
 kg_level: 0
