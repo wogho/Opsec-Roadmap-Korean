@@ -246,7 +246,7 @@
    "x": 840,
    "y": 900,
    "width": 400,
-   "height": 1180,
+   "height": 1400,
    "label": "02 신원과 접근",
    "color": "4"
   },
@@ -306,7 +306,7 @@
    "x": 1280,
    "y": 900,
    "width": 400,
-   "height": 1180,
+   "height": 1400,
    "label": "03 기기와 플랫폼",
    "color": "4"
   },
@@ -739,6 +739,26 @@
    "width": 360,
    "height": 180,
    "color": "4"
+  },
+  {
+   "id": "b7e3000000000006",
+   "type": "file",
+   "file": "02_신원과-접근/06_송금-현금-암호화폐.md",
+   "x": 860,
+   "y": 2060,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e3000000000007",
+   "type": "file",
+   "file": "03_기기와-플랫폼/06_악성코드-검사와-샌드박스.md",
+   "x": 1300,
+   "y": 2060,
+   "width": 360,
+   "height": 180,
+   "color": "4"
   }
  ],
  "edges": [
@@ -1157,6 +1177,38 @@
    "toNode": "b7e2000000002c",
    "toSide": "left",
    "label": "tailored_by"
+  },
+  {
+   "id": "e2a100000000000e",
+   "fromNode": "b7e20000000011",
+   "fromSide": "left",
+   "toNode": "b7e3000000000006",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a100000000000f",
+   "fromNode": "b7e3000000000006",
+   "fromSide": "right",
+   "toNode": "b7e2000000002e",
+   "toSide": "left",
+   "label": "tailored_by"
+  },
+  {
+   "id": "e2a1000000000010",
+   "fromNode": "b7e20000000020",
+   "fromSide": "left",
+   "toNode": "b7e3000000000007",
+   "toSide": "right",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a1000000000011",
+   "fromNode": "b7e20000000013",
+   "fromSide": "left",
+   "toNode": "b7e3000000000007",
+   "toSide": "left",
+   "label": "selects"
   }
  ]
 }
