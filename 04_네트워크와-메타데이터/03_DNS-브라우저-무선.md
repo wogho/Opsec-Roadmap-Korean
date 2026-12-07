@@ -1,7 +1,7 @@
 ---
 title: DNS·브라우저·무선
 document_id: NET-03
-version: 3.1
+version: 3.3
 status: 기준선
 last_reviewed: 2026-12-07
 review_cycle: 3개월
@@ -90,7 +90,7 @@ AirTag 같은 위치 추적 태그는 주변 휴대폰의 위치 네트워크로
 | 구획 | DNS | 브라우저 | 무선 |
 |---|---|---|---|
 | A 실명 | VPN 사업자 DNS 또는 DoH | Firefox(엄격 추적 방지)·Brave, 콘텐츠 차단기 | 네트워크별 무작위 MAC, 기기 이름 일반화 |
-| B 사생활 | 같음 | 별도 프로필 또는 Mullvad Browser, 종료 시 저장소 삭제 | 같음 |
+| B 사생활 | 같음 | 별도 프로필 또는 Mullvad Browser, 종료 시 저장소 삭제. 사업자별 비교는 [브라우저와 검색엔진 선정](07_브라우저와-검색엔진-선정.md) | 같음 |
 | C 가명 | Tor 내부 해석 | Tor Browser 기본값 | 재연결 시 변경 MAC, 블루투스 끔 |
 
 ## 6. 검증 방법
