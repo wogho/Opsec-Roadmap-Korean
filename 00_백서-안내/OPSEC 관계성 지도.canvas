@@ -356,7 +356,7 @@
    "x": 1720,
    "y": 900,
    "width": 400,
-   "height": 1400,
+   "height": 1620,
    "label": "04 네트워크와 메타데이터",
    "color": "4"
   },
@@ -729,6 +729,16 @@
    "width": 360,
    "height": 180,
    "color": "1"
+  },
+  {
+   "id": "b7e3000000000005",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/07_브라우저와-검색엔진-선정.md",
+   "x": 1740,
+   "y": 2280,
+   "width": 360,
+   "height": 180,
+   "color": "4"
   }
  ],
  "edges": [
@@ -1123,6 +1133,30 @@
    "toNode": "b7e20000000035",
    "toSide": "left",
    "label": "verified_by"
+  },
+  {
+   "id": "e2a100000000000b",
+   "fromNode": "b7e2000000001a",
+   "fromSide": "left",
+   "toNode": "b7e3000000000005",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a100000000000c",
+   "fromNode": "b7e3000000000004",
+   "fromSide": "right",
+   "toNode": "b7e3000000000005",
+   "toSide": "left",
+   "label": "selects"
+  },
+  {
+   "id": "e2a100000000000d",
+   "fromNode": "b7e3000000000005",
+   "fromSide": "right",
+   "toNode": "b7e2000000002c",
+   "toSide": "left",
+   "label": "tailored_by"
   }
  ]
 }
