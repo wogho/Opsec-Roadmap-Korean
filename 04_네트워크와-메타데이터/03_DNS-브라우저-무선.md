@@ -1,7 +1,7 @@
 ---
 title: DNS·브라우저·무선
 document_id: NET-03
-version: 3.0
+version: 3.1
 status: 기준선
 last_reviewed: 2026-12-07
 review_cycle: 3개월
@@ -75,7 +75,7 @@ Apple과 Google은 휴대폰이 수집한 AP 고유 주소(BSSID)와 GPS 좌표�
 | Pixie Dust | 일부 칩셋의 WPS 난수 생성 결함으로 PIN을 오프라인 계산 | 같음 |
 | KRACK | WPA2 4-way 핸드셰이크의 재설치로 논스 재사용을 유도 | 2017년 이후 패치된 기기와 OS[5] |
 | WPA2-PSK 사전 공격 | 캡처한 핸드셰이크로 암호를 오프라인 대입 | WPA3-SAE 또는 긴 무작위 암호 |
-| 악성 쌍둥이(evil twin) | 같은 SSID의 가짜 AP로 접속을 유도 | 공용 와이파이에서는 VPN, 자동 연결 해제 |
+| 악성 쌍둥이(evil twin) | 같은 SSID의 가짜 AP로 접속을 유도 | 공용 와이파이에서는 VPN, 자동 연결 해제([공용 와이파이](06_공용-와이파이.md)) |
 
 WPA3의 SAE 핸드셰이크는 오프라인 사전 공격을 막는다. 공유기 관리자 화면은 접속 기기 목록과 이름, 경우에 따라 DNS 기록을 보여 준다. 공유기를 관리하는 사람이 가족이라면 가족은 내 기기의 접속 시각과 질의 도메인을 볼 수 있다. 이 관측은 기기의 VPN이나 암호화 DNS로 막는다.
 
