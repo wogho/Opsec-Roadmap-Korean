@@ -306,7 +306,7 @@
    "x": 1280,
    "y": 900,
    "width": 400,
-   "height": 960,
+   "height": 1180,
    "label": "03 기기와 플랫폼",
    "color": "4"
   },
@@ -356,7 +356,7 @@
    "x": 1720,
    "y": 900,
    "width": 400,
-   "height": 1180,
+   "height": 1400,
    "label": "04 네트워크와 메타데이터",
    "color": "4"
   },
@@ -699,6 +699,26 @@
    "width": 360,
    "height": 180,
    "color": "4"
+  },
+  {
+   "id": "b7e3000000000002",
+   "type": "file",
+   "file": "03_기기와-플랫폼/05_하드웨어-선정과-구매.md",
+   "x": 1300,
+   "y": 1840,
+   "width": 360,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "b7e3000000000003",
+   "type": "file",
+   "file": "04_네트워크와-메타데이터/06_공용-와이파이.md",
+   "x": 1740,
+   "y": 2060,
+   "width": 360,
+   "height": 180,
+   "color": "4"
   }
  ],
  "edges": [
@@ -1029,6 +1049,46 @@
    "toNode": "b7e3000000000001",
    "toSide": "left",
    "label": "depends_on"
+  },
+  {
+   "id": "e2a1000000000003",
+   "fromNode": "b7e20000000013",
+   "fromSide": "bottom",
+   "toNode": "b7e3000000000002",
+   "toSide": "top",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a1000000000004",
+   "fromNode": "b7e3000000000002",
+   "fromSide": "right",
+   "toNode": "b7e2000000002e",
+   "toSide": "left",
+   "label": "tailored_by"
+  },
+  {
+   "id": "e2a1000000000005",
+   "fromNode": "b7e20000000019",
+   "fromSide": "right",
+   "toNode": "b7e3000000000003",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a1000000000006",
+   "fromNode": "b7e3000000000003",
+   "fromSide": "left",
+   "toNode": "b7e2000000001b",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a1000000000007",
+   "fromNode": "b7e3000000000003",
+   "fromSide": "right",
+   "toNode": "b7e2000000002f",
+   "toSide": "left",
+   "label": "tailored_by"
   }
  ]
 }
