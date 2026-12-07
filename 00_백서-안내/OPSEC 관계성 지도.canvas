@@ -186,7 +186,7 @@
    "x": 400,
    "y": 900,
    "width": 400,
-   "height": 1180,
+   "height": 1400,
    "label": "01 OPSEC 기초",
    "color": "1"
   },
@@ -719,6 +719,16 @@
    "width": 360,
    "height": 180,
    "color": "4"
+  },
+  {
+   "id": "b7e3000000000004",
+   "type": "file",
+   "file": "01_OPSEC-기초/06_오픈소스와-검증-가능성.md",
+   "x": 420,
+   "y": 2060,
+   "width": 360,
+   "height": 180,
+   "color": "1"
   }
  ],
  "edges": [
@@ -1089,6 +1099,30 @@
    "toNode": "b7e2000000002f",
    "toSide": "left",
    "label": "tailored_by"
+  },
+  {
+   "id": "e2a1000000000008",
+   "fromNode": "b7e3000000000004",
+   "fromSide": "right",
+   "toNode": "b7e2000000000e",
+   "toSide": "left",
+   "label": "selects"
+  },
+  {
+   "id": "e2a1000000000009",
+   "fromNode": "b7e3000000000004",
+   "fromSide": "right",
+   "toNode": "b7e20000000014",
+   "toSide": "left",
+   "label": "depends_on"
+  },
+  {
+   "id": "e2a100000000000a",
+   "fromNode": "b7e3000000000004",
+   "fromSide": "right",
+   "toNode": "b7e20000000035",
+   "toSide": "left",
+   "label": "verified_by"
   }
  ]
 }
